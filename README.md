@@ -116,7 +116,7 @@ Follow these instructions to run CareerForge AI locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CareerForge-AI.git
+git clone https://github.com/parvej-rahaman/CareerForge-AI
 
 cd CareerForge-AI
 ```
