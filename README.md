@@ -200,29 +200,6 @@ You should receive a successful health-check response.
 
 ---
 
-## 🗺️ Development Roadmap
-
-- [x] React + Vite frontend setup
-- [x] Tailwind CSS v4 integration
-- [x] Landing page UI
-- [x] Login and registration UI
-- [x] Frontend routing
-- [x] Express backend foundation
-- [ ] MongoDB Atlas integration
-- [ ] User authentication and authorization
-- [ ] Resume upload and parsing
-- [ ] Job description analysis
-- [ ] OpenAI API integration
-- [ ] Intelligent resume-job matching
-- [ ] Skill gap analysis
-- [ ] Personalized learning roadmap
-- [ ] AI-powered resume generation
-- [ ] PDF and DOCX export
-- [ ] Job application tracker
-- [ ] Testing and deployment
-
----
-
 ## 🎯 Project Goals
 
 CareerForge AI aims to:
